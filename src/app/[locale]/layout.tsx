@@ -5,6 +5,7 @@ import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import "../globals.css";
+import Header from "@/components/layout/Header";
 
 const cormorantUpright = Cormorant_Upright({
   variable: "--font-cormorant-upright",
@@ -43,7 +44,10 @@ export default async function RootLayout({
       <body
         className={`${cormorantUpright.variable} ${plusJakartaSans.variable} font-sans antialiased bg-paper text-ink`}
       >
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider>
+          <Header />
+          <main id="main-content">{children}</main>
+        </NextIntlClientProvider>
       </body>
     </html>
   );

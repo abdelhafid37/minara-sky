@@ -1,5 +1,19 @@
 {
   "Home": {
     "title": "Flota con el viento al amanecer: Impresionantes vuelos en globo aerostático sobre el horizonte"
+  },
+  "Nav": {
+    "experiences": "Experiencias",
+    "gallery": "Galería",
+    "about": "Sobre nosotros",
+    "faq": "FAQ",
+    "contact": "Contacto",
+    "bookNow": "Reservar",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "menu": "Menú",
+    "mainNavigation": "Navegación principal",
+    "language": "Idioma",
+    "skipToContent": "Saltar al contenido"
   }
 }

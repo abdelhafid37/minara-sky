@@ -21,8 +21,7 @@ function Button({
   };
 
   const classes = cn(
-    "min-h-11 py-2 px-4 font-semibold rounded-md inline-flex items-center justify-center text-center",
-    "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
+    "min-h-11 py-2 px-4 font-semibold rounded-md inline-flex items-center justify-center text-center focus-ring",
     variants[variant],
     className,
   );

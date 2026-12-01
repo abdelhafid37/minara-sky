@@ -1,5 +1,19 @@
 {
   "Home": {
     "title": "Flottez au gré du vent à l'aube : Des vols en montgolfière époustouflants vers l'horizon"
+  },
+  "Nav": {
+    "experiences": "Expériences",
+    "gallery": "Galerie",
+    "about": "À propos",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "bookNow": "Réserver",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "menu": "Menu",
+    "mainNavigation": "Navigation principale",
+    "language": "Langue",
+    "skipToContent": "Aller au contenu"
   }
 }

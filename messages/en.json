@@ -1,5 +1,19 @@
 {
   "Home": {
     "title": "Drift With the Wind at Dawn: Breathtaking Hot Air Balloon Flights Over the Horizon"
+  },
+  "Nav": {
+    "experiences": "Experiences",
+    "gallery": "Gallery",
+    "about": "About us",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "bookNow": "Book now",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menu": "Menu",
+    "mainNavigation": "Main navigation",
+    "language": "Language",
+    "skipToContent": "Skip to content"
   }
 }
