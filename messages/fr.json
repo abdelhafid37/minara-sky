@@ -15,5 +15,17 @@
     "mainNavigation": "Navigation principale",
     "language": "Langue",
     "skipToContent": "Aller au contenu"
+  },
+  "WhatsApp": {
+    "chat": "Discuter sur WhatsApp",
+    "defaultMessage": "Bonjour ! Je souhaite réserver une expérience en montgolfière à Marrakech."
+  },
+  "Footer": {
+    "tagline": "Découvrez le Maroc vu d'en haut.",
+    "explore": "Explorer",
+    "contact": "Contact",
+    "launch": "Zone de décollage : {place}",
+    "operatorNote": "MINARA SKY MOROCCO est une marque de vente et de réservation. Les vols en montgolfière sont opérés par {operator}.",
+    "rights": "© {year} MINARA SKY MOROCCO. Tous droits réservés."
   }
 }

@@ -1,13 +1,21 @@
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import Container from "../ui/Container";
 import { Link } from "@/i18n/navigation";
 import { navItems } from "./nav-items";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Button from "../ui/Button";
 import MobileMenu from "./MobileMenu";
+import { getSiteSettings } from "@/lib/sanity/get-site-settings";
+import buildWhatsAppUrl from "@/lib/whatsapp";
 
 async function Header() {
   const t = await getTranslations("Nav");
+  const locale = await getLocale();
+  const settings = await getSiteSettings(locale);
+  const tWhatsApp = await getTranslations("WhatsApp");
+  const bookingUrl = settings?.whatsappNumber
+    ? buildWhatsAppUrl(settings.whatsappNumber, tWhatsApp("defaultMessage"))
+    : "/contact";
 
   return (
     <>
@@ -43,10 +51,10 @@ async function Header() {
 
           <div className="hidden items-center gap-6 lg:flex">
             <LanguageSwitcher />
-            <Button href="/contact">{t("bookNow")}</Button>
+            <Button href={bookingUrl}>{t("bookNow")}</Button>
           </div>
 
-          <MobileMenu />
+          <MobileMenu bookingUrl={bookingUrl} />
         </Container>
       </header>
     </>

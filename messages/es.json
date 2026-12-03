@@ -15,5 +15,17 @@
     "mainNavigation": "Navegación principal",
     "language": "Idioma",
     "skipToContent": "Saltar al contenido"
+  },
+  "WhatsApp": {
+    "chat": "Chatear por WhatsApp",
+    "defaultMessage": "¡Hola! Me gustaría reservar una experiencia en globo aerostático en Marrakech."
+  },
+  "Footer": {
+    "tagline": "Descubre Marruecos desde las alturas.",
+    "explore": "Explorar",
+    "contact": "Contacto",
+    "launch": "Zona de despegue: {place}",
+    "operatorNote": "MINARA SKY MOROCCO es una marca de venta y reservas. Los vuelos en globo son operados por {operator}.",
+    "rights": "© {year} MINARA SKY MOROCCO. Todos los derechos reservados."
   }
 }

@@ -9,7 +9,7 @@ import { navItems } from "./nav-items";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Button from "../ui/Button";
 
-function MobileMenu() {
+function MobileMenu({ bookingUrl }: { bookingUrl: string }) {
   const [open, setOpen] = useState<boolean>(false);
 
   const t = useTranslations("Nav");
@@ -92,7 +92,7 @@ function MobileMenu() {
 
             <div className="mt-auto flex flex-col gap-6 pb-6 pt-10">
               <LanguageSwitcher showFullNames />
-              <Button href="/contact" onClick={() => setOpen(false)}>
+              <Button href={bookingUrl} onClick={() => setOpen(false)}>
                 {t("bookNow")}
               </Button>
             </div>

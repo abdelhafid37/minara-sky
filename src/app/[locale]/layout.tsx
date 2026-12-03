@@ -6,6 +6,8 @@ import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import "../globals.css";
 import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import WhatsAppButton from "@/components/layout/WhatsAppButton";
 
 const cormorantUpright = Cormorant_Upright({
   variable: "--font-cormorant-upright",
@@ -47,6 +49,8 @@ export default async function RootLayout({
         <NextIntlClientProvider>
           <Header />
           <main id="main-content">{children}</main>
+          <Footer />
+          <WhatsAppButton />
         </NextIntlClientProvider>
       </body>
     </html>

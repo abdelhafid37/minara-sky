@@ -15,5 +15,17 @@
     "mainNavigation": "Main navigation",
     "language": "Language",
     "skipToContent": "Skip to content"
+  },
+  "WhatsApp": {
+    "chat": "Chat on WhatsApp",
+    "defaultMessage": "Hello! I'd like to book a hot air balloon experience in Marrakech."
+  },
+  "Footer": {
+    "tagline": "Discover Morocco From Above.",
+    "explore": "Explore",
+    "contact": "Contact",
+    "launch": "Take-off area: {place}",
+    "operatorNote": "MINARA SKY MOROCCO is a booking and sales brand. Balloon flights are operated by {operator}.",
+    "rights": "© {year} MINARA SKY MOROCCO. All rights reserved."
   }
 }
