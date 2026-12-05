@@ -27,5 +27,20 @@
     "launch": "Take-off area: {place}",
     "operatorNote": "MINARA SKY MOROCCO is a booking and sales brand. Balloon flights are operated by {operator}.",
     "rights": "© {year} MINARA SKY MOROCCO. All rights reserved."
+  },
+  "Experience": {
+    "perPerson": "per person",
+    "priceOnRequest": "Price on request",
+    "secondFlightUsually": "Second flight: usually {price} per person",
+    "duration": "About {minutes} minutes in the air",
+    "includesTitle": "What's included",
+    "scheduleTitle": "Schedule",
+    "pickup": "Hotel pickup: around {time}",
+    "returnTime": "Back at the hotel: around {time}",
+    "scheduleNote": "Schedules depend on weather conditions and booking arrangements.",
+    "bookCta": "Book this experience on WhatsApp",
+    "whatsappMessage": "Hello! I'd like to book: {experience}. Could you confirm availability?",
+    "closingTitle": "Ready to book?",
+    "operatedBy": "Balloon flights are operated by {operator}."
   }
 }

@@ -27,5 +27,20 @@
     "launch": "Zone de décollage : {place}",
     "operatorNote": "MINARA SKY MOROCCO est une marque de vente et de réservation. Les vols en montgolfière sont opérés par {operator}.",
     "rights": "© {year} MINARA SKY MOROCCO. Tous droits réservés."
+  },
+  "Experience": {
+    "perPerson": "par personne",
+    "priceOnRequest": "Prix sur demande",
+    "secondFlightUsually": "Second vol : généralement {price} par personne",
+    "duration": "Environ {minutes} minutes de vol",
+    "includesTitle": "Ce qui est inclus",
+    "scheduleTitle": "Horaires",
+    "pickup": "Prise en charge à l'hôtel : vers {time}",
+    "returnTime": "Retour à l'hôtel : vers {time}",
+    "scheduleNote": "Les horaires dépendent des conditions météo et des modalités de réservation.",
+    "bookCta": "Réserver cette expérience sur WhatsApp",
+    "whatsappMessage": "Bonjour ! Je souhaite réserver : {experience}. Pouvez-vous me confirmer les disponibilités ?",
+    "closingTitle": "Prêt à réserver ?",
+    "operatedBy": "Les vols en montgolfière sont opérés par {operator}."
   }
 }

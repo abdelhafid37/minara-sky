@@ -27,5 +27,20 @@
     "launch": "Zona de despegue: {place}",
     "operatorNote": "MINARA SKY MOROCCO es una marca de venta y reservas. Los vuelos en globo son operados por {operator}.",
     "rights": "© {year} MINARA SKY MOROCCO. Todos los derechos reservados."
+  },
+  "Experience": {
+    "perPerson": "por persona",
+    "priceOnRequest": "Precio a consultar",
+    "secondFlightUsually": "Segundo vuelo: normalmente {price} por persona",
+    "duration": "Unos {minutes} minutos de vuelo",
+    "includesTitle": "Qué incluye",
+    "scheduleTitle": "Horarios",
+    "pickup": "Recogida en el hotel: sobre las {time}",
+    "returnTime": "Regreso al hotel: sobre las {time}",
+    "scheduleNote": "Los horarios dependen de las condiciones meteorológicas y de la organización de la reserva.",
+    "bookCta": "Reservar esta experiencia por WhatsApp",
+    "whatsappMessage": "¡Hola! Me gustaría reservar: {experience}. ¿Podrían confirmarme la disponibilidad?",
+    "closingTitle": "¿Listo para reservar?",
+    "operatedBy": "Los vuelos en globo son operados por {operator}."
   }
 }
