@@ -42,5 +42,11 @@
     "whatsappMessage": "Bonjour ! Je souhaite réserver : {experience}. Pouvez-vous me confirmer les disponibilités ?",
     "closingTitle": "Prêt à réserver ?",
     "operatedBy": "Les vols en montgolfière sont opérés par {operator}."
+  },
+  "Experiences": {
+    "title": "Nos expériences",
+    "intro": "Du vol classique à la montgolfière privée, ou simplement un petit-déjeuner sur la zone de décollage : choisissez ce qui vous convient, puis réservez sur WhatsApp.",
+    "metaDescription": "Expériences en montgolfière près de Marrakech. Comparez les options et réservez sur WhatsApp.",
+    "empty": "Les expériences arrivent bientôt."
   }
 }

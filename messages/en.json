@@ -42,5 +42,11 @@
     "whatsappMessage": "Hello! I'd like to book: {experience}. Could you confirm availability?",
     "closingTitle": "Ready to book?",
     "operatedBy": "Balloon flights are operated by {operator}."
+  },
+  "Experiences": {
+    "title": "Our experiences",
+    "intro": "From the classic flight to a private balloon, or simply breakfast at the launch area: choose what suits you, then book on WhatsApp.",
+    "metaDescription": "Hot air balloon experiences near Marrakech. Compare the options and book on WhatsApp.",
+    "empty": "Experiences are coming soon."
   }
 }

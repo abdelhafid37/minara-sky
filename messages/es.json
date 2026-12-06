@@ -42,5 +42,11 @@
     "whatsappMessage": "¡Hola! Me gustaría reservar: {experience}. ¿Podrían confirmarme la disponibilidad?",
     "closingTitle": "¿Listo para reservar?",
     "operatedBy": "Los vuelos en globo son operados por {operator}."
+  },
+  "Experiences": {
+    "title": "Nuestras experiencias",
+    "intro": "Desde el vuelo clásico hasta un globo privado, o simplemente un desayuno en la zona de despegue: elija lo que le convenga y reserve por WhatsApp.",
+    "metaDescription": "Experiencias en globo aerostático cerca de Marrakech. Compare las opciones y reserve por WhatsApp.",
+    "empty": "Las experiencias llegarán pronto."
   }
 }

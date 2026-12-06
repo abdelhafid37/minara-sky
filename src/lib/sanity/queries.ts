@@ -6,8 +6,31 @@ export const EXPERIENCES_QUERY = `*[_type == "experience"] | order(order asc) {
   price,
   priceOnRequest,
   secondFlightPrice,
-  durationMinutes
+  durationMinutes,
+  "image": mainImage{
+    asset,
+    hotspot,
+    crop,
+    "alt": coalesce(alt[$locale], alt.en)
+  }
 }`;
+
+export interface SanityImage {
+  asset: { _ref: string };
+  hotspot?: {
+    x: number;
+    y: number;
+    height: number;
+    width: number;
+  };
+  crop?: {
+    top: number;
+    bottom: number;
+    left: number;
+    right: number;
+  };
+  alt: string;
+}
 
 export interface ExperienceListItem {
   _id: string;
@@ -18,6 +41,7 @@ export interface ExperienceListItem {
   priceOnRequest: boolean | null;
   secondFlightPrice: number | null;
   durationMinutes: number | null;
+  image: SanityImage | null;
 }
 
 export const SITE_SETTING_QUERY = `*[_type == "siteSettings"][0] {
@@ -83,20 +107,4 @@ export interface Experience extends ExperienceListItem {
         note: string | null;
       }[]
     | null;
-  image: {
-    asset: { _ref: string };
-    hotspot?: {
-      x: number;
-      y: number;
-      height: number;
-      width: number;
-    };
-    crop?: {
-      top: number;
-      bottom: number;
-      left: number;
-      right: number;
-    };
-    alt: string;
-  } | null;
 }
