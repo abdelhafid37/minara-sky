@@ -48,5 +48,14 @@
     "intro": "Desde el vuelo clásico hasta un globo privado, o simplemente un desayuno en la zona de despegue: elija lo que le convenga y reserve por WhatsApp.",
     "metaDescription": "Experiencias en globo aerostático cerca de Marrakech. Compare las opciones y reserve por WhatsApp.",
     "empty": "Las experiencias llegarán pronto."
+  },
+  "Faq": {
+    "title": "Preguntas frecuentes",
+    "intro": "Todo lo que puede querer saber antes de su vuelo. ¿No encuentra su respuesta? Escríbanos por WhatsApp.",
+    "metaDescription": "Respuestas sobre la reserva, la recogida, el pago, el clima y cómo es un vuelo en globo aerostático cerca de Marrakech.",
+    "empty": "Las preguntas y respuestas llegarán pronto.",
+    "stillTitle": "¿Tiene otra pregunta?",
+    "askCta": "Escríbanos por WhatsApp",
+    "askMessage": "¡Hola! Tengo una pregunta antes de reservar."
   }
 }

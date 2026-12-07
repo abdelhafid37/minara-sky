@@ -48,5 +48,14 @@
     "intro": "Du vol classique à la montgolfière privée, ou simplement un petit-déjeuner sur la zone de décollage : choisissez ce qui vous convient, puis réservez sur WhatsApp.",
     "metaDescription": "Expériences en montgolfière près de Marrakech. Comparez les options et réservez sur WhatsApp.",
     "empty": "Les expériences arrivent bientôt."
+  },
+  "Faq": {
+    "title": "Questions fréquentes",
+    "intro": "Tout ce que vous pouvez souhaiter savoir avant votre vol. Une question reste sans réponse ? Posez-la-nous sur WhatsApp.",
+    "metaDescription": "Réponses sur la réservation, la prise en charge, le paiement, la météo et le déroulement d'un vol en montgolfière près de Marrakech.",
+    "empty": "Les questions et réponses arrivent bientôt.",
+    "stillTitle": "Une autre question ?",
+    "askCta": "Écrivez-nous sur WhatsApp",
+    "askMessage": "Bonjour ! J'ai une question avant de réserver."
   }
 }

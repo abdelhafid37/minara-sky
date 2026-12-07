@@ -48,5 +48,14 @@
     "intro": "From the classic flight to a private balloon, or simply breakfast at the launch area: choose what suits you, then book on WhatsApp.",
     "metaDescription": "Hot air balloon experiences near Marrakech. Compare the options and book on WhatsApp.",
     "empty": "Experiences are coming soon."
+  },
+  "Faq": {
+    "title": "Frequently asked questions",
+    "intro": "Everything you may want to know before your flight. Can't find your answer? Ask us on WhatsApp.",
+    "metaDescription": "Answers about booking, pickup, payment, weather and what to expect on a hot air balloon flight near Marrakech.",
+    "empty": "Questions and answers are coming soon.",
+    "stillTitle": "Still have a question?",
+    "askCta": "Ask us on WhatsApp",
+    "askMessage": "Hello! I have a question before booking."
   }
 }
