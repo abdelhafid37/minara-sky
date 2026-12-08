@@ -57,5 +57,15 @@
     "stillTitle": "¿Tiene otra pregunta?",
     "askCta": "Escríbanos por WhatsApp",
     "askMessage": "¡Hola! Tengo una pregunta antes de reservar."
+  },
+  "Gallery": {
+    "title": "Galería",
+    "intro": "Globos aerostáticos sobre el campo alrededor de Marrakech.",
+    "metaDescription": "Fotos de vuelos en globo aerostático sobre el campo alrededor de Marrakech.",
+    "empty": "Las fotos llegarán pronto.",
+    "lightbox": "Visor de imágenes",
+    "close": "Cerrar imagen",
+    "previous": "Imagen anterior",
+    "next": "Imagen siguiente"
   }
 }

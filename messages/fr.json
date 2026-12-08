@@ -57,5 +57,15 @@
     "stillTitle": "Une autre question ?",
     "askCta": "Écrivez-nous sur WhatsApp",
     "askMessage": "Bonjour ! J'ai une question avant de réserver."
+  },
+  "Gallery": {
+    "title": "Galerie",
+    "intro": "Des montgolfières au-dessus de la campagne autour de Marrakech.",
+    "metaDescription": "Photos de vols en montgolfière au-dessus de la campagne autour de Marrakech.",
+    "empty": "Les photos arrivent bientôt.",
+    "lightbox": "Visionneuse d'images",
+    "close": "Fermer l'image",
+    "previous": "Image précédente",
+    "next": "Image suivante"
   }
 }

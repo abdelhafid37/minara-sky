@@ -57,5 +57,15 @@
     "stillTitle": "Still have a question?",
     "askCta": "Ask us on WhatsApp",
     "askMessage": "Hello! I have a question before booking."
+  },
+  "Gallery": {
+    "title": "Gallery",
+    "intro": "Hot air balloons over the countryside around Marrakech.",
+    "metaDescription": "Photos of hot air balloon flights over the countryside around Marrakech.",
+    "empty": "Photos are coming soon.",
+    "lightbox": "Image viewer",
+    "close": "Close image",
+    "previous": "Previous image",
+    "next": "Next image"
   }
 }
