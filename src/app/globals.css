@@ -18,6 +18,11 @@
   h3 {
     @apply font-display;
   }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    @apply cursor-pointer;
+  }
 }
 
 @utility focus-ring {
