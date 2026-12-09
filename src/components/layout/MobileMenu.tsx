@@ -5,11 +5,16 @@ import * as Dialog from "@radix-ui/react-dialog";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 import Container from "../ui/Container";
-import { navItems } from "./nav-items";
+import type { NavItem } from "./nav-items";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Button from "../ui/Button";
 
-function MobileMenu({ bookingUrl }: { bookingUrl: string }) {
+interface Props {
+  items: NavItem[];
+  bookingUrl: string;
+}
+
+function MobileMenu({ bookingUrl, items }: Props) {
   const [open, setOpen] = useState<boolean>(false);
 
   const t = useTranslations("Nav");
@@ -76,7 +81,7 @@ function MobileMenu({ bookingUrl }: { bookingUrl: string }) {
 
             <nav aria-label={t("mainNavigation")} className="mt-6">
               <ul className="flex flex-col">
-                {navItems.map((item) => (
+                {items.map((item) => (
                   <li key={item.key}>
                     <Link
                       href={item.href}

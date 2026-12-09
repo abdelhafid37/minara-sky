@@ -1,12 +1,12 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import Container from "../ui/Container";
 import { Link } from "@/i18n/navigation";
-import { navItems } from "./nav-items";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Button from "../ui/Button";
 import MobileMenu from "./MobileMenu";
 import { getSiteSettings } from "@/lib/sanity/get-site-settings";
 import buildWhatsAppUrl from "@/lib/whatsapp";
+import { getNavItems } from "./get-nav-items";
 
 async function Header() {
   const t = await getTranslations("Nav");
@@ -16,6 +16,7 @@ async function Header() {
   const bookingUrl = settings?.whatsappNumber
     ? buildWhatsAppUrl(settings.whatsappNumber, tWhatsApp("defaultMessage"))
     : "/contact";
+  const items = await getNavItems();
 
   return (
     <>
@@ -36,7 +37,7 @@ async function Header() {
 
           <nav aria-label={t("mainNavigation")} className="hidden lg:block">
             <ul className="flex items-center gap-8">
-              {navItems.map((item) => (
+              {items.map((item) => (
                 <li key={item.key}>
                   <Link
                     href={item.href}
@@ -54,7 +55,7 @@ async function Header() {
             <Button href={bookingUrl}>{t("bookNow")}</Button>
           </div>
 
-          <MobileMenu bookingUrl={bookingUrl} />
+          <MobileMenu items={items} bookingUrl={bookingUrl} />
         </Container>
       </header>
     </>

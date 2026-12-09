@@ -1,9 +1,9 @@
 import { getSiteSettings } from "@/lib/sanity/get-site-settings";
 import { getLocale, getTranslations } from "next-intl/server";
 import Container from "../ui/Container";
-import { navItems } from "./nav-items";
 import { Link } from "@/i18n/navigation";
 import buildWhatsAppUrl from "@/lib/whatsapp";
+import { getNavItems } from "./get-nav-items";
 
 async function Footer() {
   const locale = await getLocale();
@@ -11,6 +11,7 @@ async function Footer() {
   const t = await getTranslations("Footer");
   const tNav = await getTranslations("Nav");
   const tWhatsApp = await getTranslations("WhatsApp");
+  const items = await getNavItems();
 
   const operator = settings?.operatorName ?? "Sky Experience";
 
@@ -28,7 +29,7 @@ async function Footer() {
               {t("explore")}
             </h2>
             <ul className="mt-4 space-y-2">
-              {navItems.map((item) => (
+              {items.map((item) => (
                 <li key={item.key}>
                   <Link href={item.href} className="focus-ring hover:underline">
                     {tNav(item.key)}
