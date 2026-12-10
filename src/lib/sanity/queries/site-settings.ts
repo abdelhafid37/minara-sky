@@ -4,6 +4,7 @@ export const SITE_SETTING_QUERY = `*[_type == "siteSettings"][0] {
   mapUrl,
   "launchLocationName": coalesce(launchLocationName[$locale], launchLocationName.en),
   "footerNote": coalesce(footerNote[$locale], footerNote.en),
+  cardFeeMAD,
 }`;
 
 export interface SiteSettings {
@@ -12,4 +13,5 @@ export interface SiteSettings {
   launchLocationName: string | null;
   mapUrl: string | null;
   footerNote: string | null;
+  cardFeeMAD: number | null;
 }

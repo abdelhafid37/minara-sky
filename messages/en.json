@@ -67,5 +67,31 @@
     "close": "Close image",
     "previous": "Previous image",
     "next": "Next image"
+  },
+  "Contact": {
+    "title": "Contact and booking",
+    "intro": "Booking is simple: message us on WhatsApp with the experience you like, and we take care of the rest.",
+    "metaDescription": "Contact us and book your hot air balloon experience near Marrakech on WhatsApp. Payment on arrival, in cash or by card.",
+    "whatsappCta": "Book on WhatsApp",
+    "whatsappNote": "Same-day bookings may be possible, depending on availability.",
+    "stepsTitle": "How booking works",
+    "step1": "Choose your experience.",
+    "step2": "Contact us on WhatsApp.",
+    "step3": "We confirm the date, the number of passengers and the experience.",
+    "step4": "We share your pickup details and the meeting point.",
+    "step5": "A driver collects you.",
+    "step6": "You pay on arrival.",
+    "paymentTitle": "Payment",
+    "paymentText": "No advance deposit is normally required. You pay on arrival, in cash or by card.",
+    "cardFee": "Paying by card adds a fee of {fee}. Paying in cash has no fee.",
+    "pickupTitle": "Hotel pickup",
+    "pickupText": "For balloon flights, hotel pickup is included within the normal pickup area. Hotels farther away may require an additional transport fee, quoted individually. Our driver waits about 10 minutes after the scheduled pickup time.",
+    "launchTitle": "Take-off area",
+    "launchText": "Flights take off near {place}, about 25 km from Marrakech.",
+    "mapLink": "Open the location in Google Maps",
+    "groupsTitle": "Groups and companies",
+    "groupsText": "Special rates may be available for large groups, companies, travel agencies and private events. Contact us for a personalised quotation.",
+    "groupsCta": "Ask for a quotation",
+    "groupsMessage": "Hello! I'd like a quotation for a group or private event."
   }
 }

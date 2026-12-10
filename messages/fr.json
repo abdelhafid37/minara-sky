@@ -67,5 +67,31 @@
     "close": "Fermer l'image",
     "previous": "Image précédente",
     "next": "Image suivante"
+  },
+  "Contact": {
+    "title": "Contact et réservation",
+    "intro": "Réserver est simple : écrivez-nous sur WhatsApp en nous indiquant l'expérience qui vous plaît, nous nous occupons du reste.",
+    "metaDescription": "Contactez-nous et réservez votre expérience en montgolfière près de Marrakech sur WhatsApp. Paiement à l'arrivée, en espèces ou par carte.",
+    "whatsappCta": "Réserver sur WhatsApp",
+    "whatsappNote": "Les réservations le jour même sont parfois possibles, selon les disponibilités.",
+    "stepsTitle": "Comment réserver",
+    "step1": "Choisissez votre expérience.",
+    "step2": "Contactez-nous sur WhatsApp.",
+    "step3": "Nous confirmons la date, le nombre de passagers et l'expérience.",
+    "step4": "Nous vous communiquons les détails de prise en charge et le point de rendez-vous.",
+    "step5": "Un chauffeur vient vous chercher.",
+    "step6": "Vous payez à l'arrivée.",
+    "paymentTitle": "Paiement",
+    "paymentText": "Aucun acompte n'est normalement demandé. Vous payez à l'arrivée, en espèces ou par carte.",
+    "cardFee": "Le paiement par carte ajoute des frais de {fee}. Le paiement en espèces est sans frais.",
+    "pickupTitle": "Prise en charge à l'hôtel",
+    "pickupText": "Pour les vols en montgolfière, la prise en charge à l'hôtel est incluse dans la zone habituelle. Les hôtels plus éloignés peuvent nécessiter des frais de transport supplémentaires, communiqués individuellement. Notre chauffeur attend environ 10 minutes après l'heure de prise en charge prévue.",
+    "launchTitle": "Zone de décollage",
+    "launchText": "Les vols décollent près de {place}, à environ 25 km de Marrakech.",
+    "mapLink": "Ouvrir l'emplacement dans Google Maps",
+    "groupsTitle": "Groupes et entreprises",
+    "groupsText": "Des tarifs spéciaux peuvent être proposés aux grands groupes, aux entreprises, aux agences de voyages et aux événements privés. Contactez-nous pour un devis personnalisé.",
+    "groupsCta": "Demander un devis",
+    "groupsMessage": "Bonjour ! Je souhaite un devis pour un groupe ou un événement privé."
   }
 }

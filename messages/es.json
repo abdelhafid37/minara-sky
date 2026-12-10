@@ -67,5 +67,31 @@
     "close": "Cerrar imagen",
     "previous": "Imagen anterior",
     "next": "Imagen siguiente"
+  },
+  "Contact": {
+    "title": "Contacto y reservas",
+    "intro": "Reservar es sencillo: escríbanos por WhatsApp indicando la experiencia que le gusta y nos encargamos del resto.",
+    "metaDescription": "Contáctenos y reserve su experiencia en globo aerostático cerca de Marrakech por WhatsApp. Pago a la llegada, en efectivo o con tarjeta.",
+    "whatsappCta": "Reservar por WhatsApp",
+    "whatsappNote": "Las reservas para el mismo día pueden ser posibles, según la disponibilidad.",
+    "stepsTitle": "Cómo funciona la reserva",
+    "step1": "Elija su experiencia.",
+    "step2": "Contáctenos por WhatsApp.",
+    "step3": "Confirmamos la fecha, el número de pasajeros y la experiencia.",
+    "step4": "Le enviamos los detalles de la recogida y el punto de encuentro.",
+    "step5": "Un conductor le recoge.",
+    "step6": "Paga a su llegada.",
+    "paymentTitle": "Pago",
+    "paymentText": "Normalmente no se exige un depósito anticipado. Se paga a la llegada, en efectivo o con tarjeta.",
+    "cardFee": "El pago con tarjeta añade una comisión de {fee}. El pago en efectivo no tiene comisión.",
+    "pickupTitle": "Recogida en el hotel",
+    "pickupText": "En los vuelos en globo, la recogida en el hotel está incluida dentro de la zona habitual. Los hoteles más alejados pueden requerir un suplemento de transporte, comunicado de forma individual. Nuestro conductor espera unos 10 minutos después de la hora de recogida prevista.",
+    "launchTitle": "Zona de despegue",
+    "launchText": "Los vuelos despegan cerca de {place}, a unos 25 km de Marrakech.",
+    "mapLink": "Abrir la ubicación en Google Maps",
+    "groupsTitle": "Grupos y empresas",
+    "groupsText": "Pueden ofrecerse tarifas especiales para grandes grupos, empresas, agencias de viajes y eventos privados. Contáctenos para obtener un presupuesto personalizado.",
+    "groupsCta": "Pedir un presupuesto",
+    "groupsMessage": "¡Hola! Me gustaría un presupuesto para un grupo o evento privado."
   }
 }
