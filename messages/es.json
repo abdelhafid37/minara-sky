@@ -1,6 +1,22 @@
 {
   "Home": {
-    "title": "Flota con el viento al amanecer: Impresionantes vuelos en globo aerostático sobre el horizonte"
+    "metaTitle": "Globo aerostático Marrakech | MINARA SKY MOROCCO",
+    "metaDescription": "Reserve un vuelo en globo aerostático cerca de Marrakech por WhatsApp. Vistas del campo, desayuno marroquí tradicional y recogida en el hotel.",
+    "heroTitle": "Descubre Marruecos desde las alturas.",
+    "heroText": "Viva la magia de un vuelo en globo sobre Marrakech y disfrute de vistas inolvidables de las montañas del Atlas.",
+    "bookCta": "Reservar por WhatsApp",
+    "seeExperiences": "Ver nuestras experiencias",
+    "experiencesTitle": "Elija su experiencia",
+    "allExperiences": "Ver todas las experiencias",
+    "howTitle": "Cómo funciona",
+    "how1Title": "Elija y escríbanos",
+    "how1Text": "Elija una experiencia y contáctenos por WhatsApp.",
+    "how2Title": "Nosotros lo confirmamos todo",
+    "how2Text": "Confirmamos la fecha, los pasajeros y los detalles de la recogida.",
+    "how3Title": "Conozca a su conductor",
+    "how3Text": "Un conductor le recoge y usted paga a la llegada, en efectivo o con tarjeta.",
+    "ctaTitle": "¿Listo para ver Marruecos desde las alturas?",
+    "ctaText": "Escríbanos por WhatsApp y confirmaremos la disponibilidad para su fecha."
   },
   "Nav": {
     "experiences": "Experiencias",

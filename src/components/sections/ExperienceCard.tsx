@@ -5,11 +5,15 @@ import type { ExperienceListItem } from "@/lib/sanity/queries";
 import { getLocale, getTranslations } from "next-intl/server";
 import Image from "next/image";
 
+interface Props {
+  experience: ExperienceListItem;
+  headingLevel?: "h2" | "h3";
+}
+
 async function ExperienceCard({
   experience,
-}: {
-  experience: ExperienceListItem;
-}) {
+  headingLevel: Heading = "h2",
+}: Props) {
   const locale = await getLocale();
   const t = await getTranslations("Experience");
 
@@ -26,14 +30,14 @@ async function ExperienceCard({
         />
       )}
       <div className="flex flex-1 flex-col p-5">
-        <h2 className="text-2xl font-semibold">
+        <Heading className="text-2xl font-semibold">
           <Link
             href={`/experiences/${experience.slug}`}
             className="outline-none after:absolute after:inset-0 group-hover:underline"
           >
             {experience.title}
           </Link>
-        </h2>
+        </Heading>
         <p className="mt-2 line-clamp-3">{experience.shortDescription}</p>
         <div className="mt-auto pt-4">
           {experience.priceOnRequest || !experience.price ? (
