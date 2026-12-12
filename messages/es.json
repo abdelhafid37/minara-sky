@@ -16,7 +16,14 @@
     "how3Title": "Conozca a su conductor",
     "how3Text": "Un conductor le recoge y usted paga a la llegada, en efectivo o con tarjeta.",
     "ctaTitle": "¿Listo para ver Marruecos desde las alturas?",
-    "ctaText": "Escríbanos por WhatsApp y confirmaremos la disponibilidad para su fecha."
+    "ctaText": "Escríbanos por WhatsApp y confirmaremos la disponibilidad para su fecha.",
+    "galleryTitle": "Momentos en el cielo",
+    "galleryCta": "Ver toda la galería",
+    "aboutTitle": "¿Quién opera los vuelos?",
+    "aboutText": "MINARA SKY MOROCCO se encarga de la venta y la coordinación de las reservas. Los vuelos en globo son operados por {operator}.",
+    "aboutCta": "Más sobre nosotros",
+    "faqTitle": "Preguntas antes de volar",
+    "faqCta": "Ver todas las preguntas"
   },
   "Nav": {
     "experiences": "Experiencias",

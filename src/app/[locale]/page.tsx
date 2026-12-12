@@ -1,13 +1,20 @@
 import ExperienceCard from "@/components/sections/ExperienceCard";
+import FaqAccordion from "@/components/sections/FaqAccordion";
+import GalleryTeaser from "@/components/sections/GalleryTeaser";
 import HomeHero from "@/components/sections/HomeHero";
 import Button from "@/components/ui/Button";
 import Section from "@/components/ui/Section";
 import { routing } from "@/i18n/routing";
 import { client } from "@/lib/sanity/client";
+import { getPageSlugs } from "@/lib/sanity/get-page-slugs";
 import { getSiteSettings } from "@/lib/sanity/get-site-settings";
 import {
   type ExperienceListItem,
   EXPERIENCES_QUERY,
+  type FaqListItem,
+  FAQS_QUERY,
+  GALLERY_QUERY,
+  type GalleryItem,
 } from "@/lib/sanity/queries";
 import buildWhatsAppUrl from "@/lib/whatsapp";
 import type { Metadata } from "next";
@@ -35,18 +42,24 @@ async function HomePage({ params }: Props) {
 
   const t = await getTranslations("Home");
   const tWhatsApp = await getTranslations("WhatsApp");
-  const settings = await getSiteSettings(locale);
-  const experiences = await client.fetch<ExperienceListItem[]>(
-    EXPERIENCES_QUERY,
-    { locale },
-  );
+
+  const [settings, experiences, gallery, faqs, pageSlugs] = await Promise.all([
+    getSiteSettings(locale),
+    client.fetch<ExperienceListItem[]>(EXPERIENCES_QUERY, { locale }),
+    client.fetch<GalleryItem[]>(GALLERY_QUERY, { locale }),
+    client.fetch<FaqListItem[]>(FAQS_QUERY, { locale }),
+    getPageSlugs(),
+  ]);
+
   const bookingUrl = settings?.whatsappNumber
     ? buildWhatsAppUrl(settings.whatsappNumber, tWhatsApp("defaultMessage"))
     : null;
+  const operator = settings?.operatorName ?? "Sky Experience";
 
   return (
     <>
       <HomeHero />
+
       <Section tone="paper">
         <h2 className="text-4xl font-semibold lg:text-5xl">
           {t("experiencesTitle")}
@@ -70,6 +83,7 @@ async function HomePage({ params }: Props) {
           {t("allExperiences")}
         </Button>
       </Section>
+
       <Section tone="sand">
         <h2 className="text-4xl font-semibold lg:text-5xl">{t("howTitle")}</h2>
         <ol className="mt-10 grid gap-8 md:grid-cols-3">
@@ -86,6 +100,50 @@ async function HomePage({ params }: Props) {
           ))}
         </ol>
       </Section>
+
+      {gallery.length > 0 && (
+        <Section tone="paper">
+          <h2 className="text-4xl font-semibold lg:text-5xl">
+            {t("galleryTitle")}
+          </h2>
+          <GalleryTeaser items={gallery.slice(0, 6)} />
+        </Section>
+      )}
+
+      <Section tone="sand">
+        <h2 className="text-4xl font-semibold lg:text-5xl">
+          {t("aboutTitle")}
+        </h2>
+        <p className="mt-4 max-w-2xl text-lg">{t("aboutText", { operator })}</p>
+        {pageSlugs.includes("about") && (
+          <Button
+            variant="outline"
+            className="mt-8 w-full sm:w-auto"
+            href="/about"
+          >
+            {t("aboutCta")}
+          </Button>
+        )}
+      </Section>
+
+      {faqs.length > 0 && (
+        <Section tone="paper">
+          <h2 className="text-4xl font-semibold lg:text-5xl">
+            {t("faqTitle")}
+          </h2>
+          <div className="mt-10 max-w-3xl">
+            <FaqAccordion items={faqs.slice(0, 4)} headingLevel="h3" />
+          </div>
+          <Button
+            variant="outline"
+            className="mt-10 w-full sm:w-auto"
+            href="/faq"
+          >
+            {t("faqCta")}
+          </Button>
+        </Section>
+      )}
+
       <Section tone="ink">
         <h2 className="text-4xl font-semibold lg:text-5xl">{t("ctaTitle")}</h2>
         <p className="mt-4 max-w-xl text-lg">{t("ctaText")}</p>

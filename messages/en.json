@@ -16,7 +16,14 @@
     "how3Title": "Meet your driver",
     "how3Text": "A driver collects you, and you pay on arrival, in cash or by card.",
     "ctaTitle": "Ready to see Morocco from above?",
-    "ctaText": "Message us on WhatsApp and we'll confirm availability for your date."
+    "ctaText": "Message us on WhatsApp and we'll confirm availability for your date.",
+    "galleryTitle": "Moments in the sky",
+    "galleryCta": "See the full gallery",
+    "aboutTitle": "Who operates the flights?",
+    "aboutText": "MINARA SKY MOROCCO handles sales and booking coordination. Balloon flights are operated by {operator}.",
+    "aboutCta": "More about us",
+    "faqTitle": "Questions before you fly",
+    "faqCta": "See all questions"
   },
   "Nav": {
     "experiences": "Experiences",

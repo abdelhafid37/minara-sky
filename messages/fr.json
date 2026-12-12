@@ -16,7 +16,14 @@
     "how3Title": "Retrouvez votre chauffeur",
     "how3Text": "Un chauffeur vient vous chercher et vous payez à l'arrivée, en espèces ou par carte.",
     "ctaTitle": "Prêt à découvrir le Maroc vu d'en haut ?",
-    "ctaText": "Écrivez-nous sur WhatsApp et nous confirmerons les disponibilités pour votre date."
+    "ctaText": "Écrivez-nous sur WhatsApp et nous confirmerons les disponibilités pour votre date.",
+    "galleryTitle": "Moments dans le ciel",
+    "galleryCta": "Voir toute la galerie",
+    "aboutTitle": "Qui opère les vols ?",
+    "aboutText": "MINARA SKY MOROCCO s'occupe de la vente et de la coordination des réservations. Les vols en montgolfière sont opérés par {operator}.",
+    "aboutCta": "En savoir plus sur nous",
+    "faqTitle": "Questions avant de voler",
+    "faqCta": "Voir toutes les questions"
   },
   "Nav": {
     "experiences": "Expériences",
