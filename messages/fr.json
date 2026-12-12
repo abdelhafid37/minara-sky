@@ -116,5 +116,17 @@
     "groupsText": "Des tarifs spéciaux peuvent être proposés aux grands groupes, aux entreprises, aux agences de voyages et aux événements privés. Contactez-nous pour un devis personnalisé.",
     "groupsCta": "Demander un devis",
     "groupsMessage": "Bonjour ! Je souhaite un devis pour un groupe ou un événement privé."
+  },
+  "NotFound": {
+    "title": "Page introuvable",
+    "text": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "home": "Retour à l'accueil",
+    "experiences": "Voir nos expériences"
+  },
+  "Error": {
+    "title": "Une erreur est survenue",
+    "text": "Nous n'avons pas pu charger cette page. Veuillez réessayer dans un instant.",
+    "retry": "Réessayer",
+    "home": "Retour à l'accueil"
   }
 }

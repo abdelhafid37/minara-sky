@@ -116,5 +116,17 @@
     "groupsText": "Special rates may be available for large groups, companies, travel agencies and private events. Contact us for a personalised quotation.",
     "groupsCta": "Ask for a quotation",
     "groupsMessage": "Hello! I'd like a quotation for a group or private event."
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for doesn't exist or has moved.",
+    "home": "Back to home",
+    "experiences": "See our experiences"
+  },
+  "Error": {
+    "title": "Something went wrong",
+    "text": "We couldn't load this page. Please try again in a moment.",
+    "retry": "Try again",
+    "home": "Back to home"
   }
 }

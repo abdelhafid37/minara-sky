@@ -116,5 +116,17 @@
     "groupsText": "Pueden ofrecerse tarifas especiales para grandes grupos, empresas, agencias de viajes y eventos privados. Contáctenos para obtener un presupuesto personalizado.",
     "groupsCta": "Pedir un presupuesto",
     "groupsMessage": "¡Hola! Me gustaría un presupuesto para un grupo o evento privado."
+  },
+  "NotFound": {
+    "title": "Página no encontrada",
+    "text": "La página que busca no existe o se ha movido.",
+    "home": "Volver al inicio",
+    "experiences": "Ver nuestras experiencias"
+  },
+  "Error": {
+    "title": "Algo salió mal",
+    "text": "No pudimos cargar esta página. Inténtelo de nuevo en un momento.",
+    "retry": "Reintentar",
+    "home": "Volver al inicio"
   }
 }
