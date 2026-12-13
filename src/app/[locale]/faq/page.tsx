@@ -5,7 +5,7 @@ import { routing } from "@/i18n/routing";
 import { client } from "@/lib/sanity/client";
 import { getSiteSettings } from "@/lib/sanity/get-site-settings";
 import { type FaqListItem, FAQS_QUERY } from "@/lib/sanity/queries";
-import buildWhatsAppUrl from "@/lib/whatsapp";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -33,9 +33,7 @@ async function FaqPage({ params }: Props) {
   const t = await getTranslations("Faq");
   const faqs = await client.fetch<FaqListItem[]>(FAQS_QUERY, { locale });
   const settings = await getSiteSettings(locale);
-  const askUrl = settings?.whatsappNumber
-    ? buildWhatsAppUrl(settings.whatsappNumber, t("askMessage"))
-    : "/contact";
+  const askUrl = getWhatsAppUrl(settings, t("askMessage")) ?? "/contact";
 
   return (
     <>

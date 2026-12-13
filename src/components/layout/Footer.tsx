@@ -2,7 +2,7 @@ import { getSiteSettings } from "@/lib/sanity/get-site-settings";
 import { getLocale, getTranslations } from "next-intl/server";
 import Container from "../ui/Container";
 import { Link } from "@/i18n/navigation";
-import buildWhatsAppUrl from "@/lib/whatsapp";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { getNavItems } from "./get-nav-items";
 
 async function Footer() {
@@ -14,6 +14,7 @@ async function Footer() {
   const items = await getNavItems();
 
   const operator = settings?.operatorName ?? "Sky Experience";
+  const whatsappUrl = getWhatsAppUrl(settings, tWhatsApp("defaultMessage"));
 
   return (
     <footer className="bg-ink text-paper">
@@ -44,13 +45,10 @@ async function Footer() {
               {t("contact")}
             </h2>
             <ul className="mt-4 space-y-2">
-              {settings?.whatsappNumber && (
+              {whatsappUrl && (
                 <li>
                   <a
-                    href={buildWhatsAppUrl(
-                      settings.whatsappNumber,
-                      tWhatsApp("defaultMessage"),
-                    )}
+                    href={whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="focus-ring hover:underline"

@@ -1,5 +1,5 @@
 import { getSiteSettings } from "@/lib/sanity/get-site-settings";
-import buildWhatsAppUrl from "@/lib/whatsapp";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { MessageCircle } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 
@@ -8,9 +8,8 @@ async function WhatsAppButton() {
   const settings = await getSiteSettings(locale);
   const t = await getTranslations("WhatsApp");
 
-  if (!settings || !settings.whatsappNumber) return null;
-
-  const url = buildWhatsAppUrl(settings.whatsappNumber, t("defaultMessage"));
+  const url = getWhatsAppUrl(settings, t("defaultMessage"));
+  if (!url) return null;
 
   return (
     <a

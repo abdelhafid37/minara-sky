@@ -5,7 +5,7 @@ import LanguageSwitcher from "./LanguageSwitcher";
 import Button from "../ui/Button";
 import MobileMenu from "./MobileMenu";
 import { getSiteSettings } from "@/lib/sanity/get-site-settings";
-import buildWhatsAppUrl from "@/lib/whatsapp";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { getNavItems } from "./get-nav-items";
 
 async function Header() {
@@ -13,9 +13,8 @@ async function Header() {
   const locale = await getLocale();
   const settings = await getSiteSettings(locale);
   const tWhatsApp = await getTranslations("WhatsApp");
-  const bookingUrl = settings?.whatsappNumber
-    ? buildWhatsAppUrl(settings.whatsappNumber, tWhatsApp("defaultMessage"))
-    : "/contact";
+  const bookingUrl =
+    getWhatsAppUrl(settings, tWhatsApp("defaultMessage")) ?? "/contact";
   const items = await getNavItems();
 
   return (

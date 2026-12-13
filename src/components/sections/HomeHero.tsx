@@ -1,6 +1,6 @@
 import { getSiteSettings } from "@/lib/sanity/get-site-settings";
 import urlFor from "@/lib/sanity/image";
-import buildWhatsAppUrl from "@/lib/whatsapp";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { getLocale, getTranslations } from "next-intl/server";
 import Image from "next/image";
 import Container from "../ui/Container";
@@ -12,9 +12,7 @@ async function HomeHero() {
   const t = await getTranslations("Home");
   const tWhatsApp = await getTranslations("WhatsApp");
 
-  const bookingUrl = settings?.whatsappNumber
-    ? buildWhatsAppUrl(settings.whatsappNumber, tWhatsApp("defaultMessage"))
-    : null;
+  const bookingUrl = getWhatsAppUrl(settings, tWhatsApp("defaultMessage"));
   const hero = settings?.heroImage;
 
   return (

@@ -16,7 +16,7 @@ import {
   GALLERY_QUERY,
   type GalleryItem,
 } from "@/lib/sanity/queries";
-import buildWhatsAppUrl from "@/lib/whatsapp";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -51,9 +51,7 @@ async function HomePage({ params }: Props) {
     getPageSlugs(),
   ]);
 
-  const bookingUrl = settings?.whatsappNumber
-    ? buildWhatsAppUrl(settings.whatsappNumber, tWhatsApp("defaultMessage"))
-    : null;
+  const bookingUrl = getWhatsAppUrl(settings, tWhatsApp("defaultMessage"));
   const operator = settings?.operatorName ?? "Sky Experience";
 
   return (

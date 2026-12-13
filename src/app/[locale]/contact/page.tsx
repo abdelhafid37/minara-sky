@@ -3,7 +3,7 @@ import Section from "@/components/ui/Section";
 import { routing } from "@/i18n/routing";
 import formatPrice from "@/lib/format-price";
 import { getSiteSettings } from "@/lib/sanity/get-site-settings";
-import buildWhatsAppUrl from "@/lib/whatsapp";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -32,13 +32,8 @@ async function ContactPage({ params }: Props) {
   const tWhatsApp = await getTranslations("WhatsApp");
   const settings = await getSiteSettings(locale);
 
-  const bookingUrl = settings?.whatsappNumber
-    ? buildWhatsAppUrl(settings.whatsappNumber, tWhatsApp("defaultMessage"))
-    : null;
-
-  const groupsUrl = settings?.whatsappNumber
-    ? buildWhatsAppUrl(settings.whatsappNumber, t("groupsMessage"))
-    : null;
+  const bookingUrl = getWhatsAppUrl(settings, tWhatsApp("defaultMessage"));
+  const groupsUrl = getWhatsAppUrl(settings, t("groupsMessage"));
 
   return (
     <>

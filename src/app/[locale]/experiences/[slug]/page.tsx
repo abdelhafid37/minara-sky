@@ -8,7 +8,7 @@ import { getExperience } from "@/lib/sanity/get-experience";
 import { getSiteSettings } from "@/lib/sanity/get-site-settings";
 import urlFor from "@/lib/sanity/image";
 import { EXPERIENCE_SLUGS_QUERY } from "@/lib/sanity/queries";
-import buildWhatsAppUrl from "@/lib/whatsapp";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { ArrowLeftIcon, Check } from "lucide-react";
 import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
@@ -52,12 +52,11 @@ async function ExperiencePage({ params }: Props) {
   const t = await getTranslations("Experience");
   const tNav = await getTranslations("Nav");
 
-  const bookingUrl = settings?.whatsappNumber
-    ? buildWhatsAppUrl(
-        settings.whatsappNumber,
-        t("whatsappMessage", { experience: experience.title }),
-      )
-    : "/contact";
+  const bookingUrl =
+    getWhatsAppUrl(
+      settings,
+      t("whatsappMessage", { experience: experience.title }),
+    ) ?? "/contact";
 
   const operator = settings?.operatorName ?? "Sky Experience";
 
