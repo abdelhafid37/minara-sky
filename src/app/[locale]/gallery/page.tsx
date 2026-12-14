@@ -3,6 +3,7 @@ import Section from "@/components/ui/Section";
 import { routing } from "@/i18n/routing";
 import { client } from "@/lib/sanity/client";
 import { GALLERY_QUERY, type GalleryItem } from "@/lib/sanity/queries";
+import { buildMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -16,10 +17,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Gallery" });
 
-  return {
+  return buildMetadata({
+    locale,
+    path: "/gallery",
     title: t("title"),
     description: t("metaDescription"),
-  };
+  });
 }
 
 async function GalleryPage({ params }: Props) {

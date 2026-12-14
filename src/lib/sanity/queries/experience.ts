@@ -1,4 +1,4 @@
-import type { SanityImage } from "./shared";
+import type { SanityImage, SeoOverride } from "./shared";
 
 export const EXPERIENCES_QUERY = `*[_type == "experience"] | order(order asc) {
   _id,
@@ -30,6 +30,7 @@ export interface ExperienceListItem {
 }
 
 export const EXPERIENCE_SLUGS_QUERY = `*[_type == "experience" && defined(slug.current)].slug.current`;
+
 export const EXPERIENCE_QUERY = `*[_type == "experience" && slug.current == $slug][0] {
   _id,
   "slug": slug.current,
@@ -56,6 +57,10 @@ export const EXPERIENCE_QUERY = `*[_type == "experience" && slug.current == $slu
     hotspot,
     crop,
     "alt": coalesce(alt[$locale], alt.en)
+  },
+  "seo": seo{
+    "title": coalesce(metaTitle[$locale], metaTitle.en),
+    "description": coalesce(metaDescription[$locale], metaDescription.en),
   }
 }`;
 
@@ -76,4 +81,5 @@ export interface Experience extends ExperienceListItem {
         note: string | null;
       }[]
     | null;
+  seo: SeoOverride | null;
 }

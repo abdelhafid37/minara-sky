@@ -10,6 +10,7 @@ import {
 } from "@/lib/sanity/queries";
 import Section from "@/components/ui/Section";
 import ExperienceCard from "@/components/sections/ExperienceCard";
+import { buildMetadata } from "@/lib/seo";
 
 interface Props {
   params: Promise<{ locale: string }>;
@@ -19,10 +20,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Experiences" });
 
-  return {
+  return buildMetadata({
+    locale,
+    path: "/experiences",
     title: t("title"),
     description: t("metaDescription"),
-  };
+  });
 }
 
 async function ExperiencesPage({ params }: Props) {

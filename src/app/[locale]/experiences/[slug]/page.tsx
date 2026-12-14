@@ -8,6 +8,7 @@ import { getExperience } from "@/lib/sanity/get-experience";
 import { getSiteSettings } from "@/lib/sanity/get-site-settings";
 import urlFor from "@/lib/sanity/image";
 import { EXPERIENCE_SLUGS_QUERY } from "@/lib/sanity/queries";
+import { buildMetadata } from "@/lib/seo";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { ArrowLeftIcon, Check } from "lucide-react";
 import type { Metadata } from "next";
@@ -34,10 +35,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!experience) return {};
 
-  return {
-    title: experience.title,
-    description: experience.shortDescription,
-  };
+  return buildMetadata({
+    locale,
+    path: `/experiences/${slug}`,
+    title: experience.seo?.title ?? experience.title,
+    description: experience.seo?.description ?? experience.shortDescription,
+    image: experience.image,
+  });
 }
 
 async function ExperiencePage({ params }: Props) {

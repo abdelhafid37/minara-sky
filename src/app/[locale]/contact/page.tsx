@@ -3,6 +3,7 @@ import Section from "@/components/ui/Section";
 import { routing } from "@/i18n/routing";
 import formatPrice from "@/lib/format-price";
 import { getSiteSettings } from "@/lib/sanity/get-site-settings";
+import { buildMetadata } from "@/lib/seo";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
@@ -17,10 +18,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Contact" });
 
-  return {
+  return buildMetadata({
+    locale,
+    path: "/contact",
     title: t("title"),
     description: t("metaDescription"),
-  };
+  });
 }
 
 async function ContactPage({ params }: Props) {

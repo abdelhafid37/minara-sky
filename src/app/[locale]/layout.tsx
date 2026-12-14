@@ -8,6 +8,7 @@ import "../globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
+import { SITE_NAME } from "@/lib/seo";
 
 const cormorantUpright = Cormorant_Upright({
   variable: "--font-cormorant-upright",
@@ -21,8 +22,8 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "",
-  description: "",
+  metadataBase: new URL(process.env.SITE_URL ?? "http://localhost:3000"),
+  title: { default: SITE_NAME, template: `%s | ${SITE_NAME}` },
 };
 
 export function generateStaticParams() {

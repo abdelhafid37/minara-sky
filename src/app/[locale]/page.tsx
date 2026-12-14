@@ -16,6 +16,7 @@ import {
   GALLERY_QUERY,
   type GalleryItem,
 } from "@/lib/sanity/queries";
+import { buildMetadata } from "@/lib/seo";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
@@ -29,10 +30,14 @@ interface Props {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Home" });
-  return {
+
+  return buildMetadata({
+    locale,
+    path: "",
     title: t("metaTitle"),
     description: t("metaDescription"),
-  };
+    absoluteTitle: true,
+  });
 }
 
 async function HomePage({ params }: Props) {

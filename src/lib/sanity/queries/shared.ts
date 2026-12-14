@@ -14,3 +14,8 @@ export interface SanityImage {
   };
   alt: string;
 }
+
+export interface SeoOverride {
+  title: string | null;
+  description: string | null;
+}

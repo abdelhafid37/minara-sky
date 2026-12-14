@@ -4,6 +4,7 @@ import { routing } from "@/i18n/routing";
 import { client } from "@/lib/sanity/client";
 import { getPage } from "@/lib/sanity/get-page";
 import { PAGE_SLUGS_QUERY } from "@/lib/sanity/queries";
+import { buildMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
@@ -26,10 +27,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = await getPage(slug, locale);
   if (!page) return {};
 
-  return {
-    title: page.title,
-    description: page.intro ?? undefined,
-  };
+  return buildMetadata({
+    locale,
+    path: `/${slug}`,
+    title: page.seo?.title ?? page.title,
+    description: page.seo?.description ?? page.intro ?? undefined,
+  });
 }
 
 async function CmsPage({ params }: Props) {
