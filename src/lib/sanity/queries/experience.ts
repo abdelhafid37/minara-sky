@@ -83,3 +83,8 @@ export interface Experience extends ExperienceListItem {
     | null;
   seo: SeoOverride | null;
 }
+
+export const EXPERIENCE_SITEMAP_QUERY = `*[_type == "experience" && defined(slug.current)]{
+  "slug": slug.current,
+  "updatedAt": _updatedAt,
+}`;

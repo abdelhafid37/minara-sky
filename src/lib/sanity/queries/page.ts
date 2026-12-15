@@ -23,3 +23,8 @@ export interface PageData {
   body: PortableTextProps["value"] | null;
   seo: SeoOverride | null;
 }
+
+export const PAGE_SITEMAP_QUERY = `*[_type == "page" && defined(slug.current) && operatorApproved == true]{
+  "slug": slug.current,
+  "updatedAt": _updatedAt,
+}`;

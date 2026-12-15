@@ -19,3 +19,8 @@ export interface SeoOverride {
   title: string | null;
   description: string | null;
 }
+
+export interface SitemapEntry {
+  slug: string;
+  updatedAt: string;
+}
