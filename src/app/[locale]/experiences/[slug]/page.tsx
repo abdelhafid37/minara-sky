@@ -1,3 +1,4 @@
+import JsonLd from "@/components/JsonLd";
 import Button from "@/components/ui/Button";
 import Section from "@/components/ui/Section";
 import { Link } from "@/i18n/navigation";
@@ -9,6 +10,7 @@ import { getSiteSettings } from "@/lib/sanity/get-site-settings";
 import urlFor from "@/lib/sanity/image";
 import { EXPERIENCE_SLUGS_QUERY } from "@/lib/sanity/queries";
 import { buildMetadata } from "@/lib/seo";
+import { tripData } from "@/lib/structured-data";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { ArrowLeftIcon, Check } from "lucide-react";
 import type { Metadata } from "next";
@@ -66,6 +68,7 @@ async function ExperiencePage({ params }: Props) {
 
   return (
     <>
+      <JsonLd data={tripData(experience, settings, locale)} />
       <Section tone="paper">
         <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
           <div className="lg:order-last">

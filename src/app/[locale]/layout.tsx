@@ -4,12 +4,15 @@ import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import "../globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import { SITE_NAME } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site-url";
+import { getSiteSettings } from "@/lib/sanity/get-site-settings";
+import JsonLd from "@/components/JsonLd";
+import { organizationData } from "@/lib/structured-data";
+import "../globals.css";
 
 const cormorantUpright = Cormorant_Upright({
   variable: "--font-cormorant-upright",
@@ -39,9 +42,10 @@ export default async function RootLayout({
   params: Promise<{ locale: string }>;
 }>) {
   const { locale } = await params;
-
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
+
+  const settings = await getSiteSettings(locale);
 
   return (
     <html lang={locale}>
@@ -49,6 +53,7 @@ export default async function RootLayout({
         className={`${cormorantUpright.variable} ${plusJakartaSans.variable} font-sans antialiased bg-paper text-ink`}
       >
         <NextIntlClientProvider>
+          <JsonLd data={organizationData(settings, locale)} />
           <Header />
           <main id="main-content">{children}</main>
           <Footer />
