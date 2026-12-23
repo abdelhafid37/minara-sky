@@ -1,0 +1,132 @@
+{
+  "Home": {
+    "metaTitle": "Globo aerostático Marrakech | MINARA SKY MOROCCO",
+    "metaDescription": "Reserve un vuelo en globo aerostático cerca de Marrakech por WhatsApp. Vistas del campo, desayuno marroquí tradicional y recogida en el hotel.",
+    "heroTitle": "Descubre Marruecos desde las alturas.",
+    "heroText": "Viva la magia de un vuelo en globo sobre Marrakech y disfrute de vistas inolvidables de las montañas del Atlas.",
+    "bookCta": "Reservar por WhatsApp",
+    "seeExperiences": "Ver nuestras experiencias",
+    "experiencesTitle": "Elija su experiencia",
+    "allExperiences": "Ver todas las experiencias",
+    "howTitle": "Cómo funciona",
+    "how1Title": "Elija y escríbanos",
+    "how1Text": "Elija una experiencia y contáctenos por WhatsApp.",
+    "how2Title": "Nosotros lo confirmamos todo",
+    "how2Text": "Confirmamos la fecha, los pasajeros y los detalles de la recogida.",
+    "how3Title": "Conozca a su conductor",
+    "how3Text": "Un conductor le recoge y usted paga a la llegada, en efectivo o con tarjeta.",
+    "ctaTitle": "¿Listo para ver Marruecos desde las alturas?",
+    "ctaText": "Escríbanos por WhatsApp y confirmaremos la disponibilidad para su fecha.",
+    "galleryTitle": "Momentos en el cielo",
+    "galleryCta": "Ver toda la galería",
+    "aboutTitle": "¿Quién opera los vuelos?",
+    "aboutText": "MINARA SKY MOROCCO se encarga de la venta y la coordinación de las reservas. Los vuelos en globo son operados por {operator}.",
+    "aboutCta": "Más sobre nosotros",
+    "faqTitle": "Preguntas antes de volar",
+    "faqCta": "Ver todas las preguntas"
+  },
+  "Nav": {
+    "experiences": "Experiencias",
+    "gallery": "Galería",
+    "about": "Sobre nosotros",
+    "faq": "FAQ",
+    "contact": "Contacto",
+    "bookNow": "Reservar",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "menu": "Menú",
+    "mainNavigation": "Navegación principal",
+    "language": "Idioma",
+    "skipToContent": "Saltar al contenido"
+  },
+  "WhatsApp": {
+    "chat": "Chatear por WhatsApp",
+    "defaultMessage": "¡Hola! Me gustaría reservar una experiencia en globo aerostático en Marrakech."
+  },
+  "Footer": {
+    "tagline": "Descubre Marruecos desde las alturas.",
+    "explore": "Explorar",
+    "contact": "Contacto",
+    "launch": "Zona de despegue: {place}",
+    "operatorNote": "MINARA SKY MOROCCO es una marca de venta y reservas. Los vuelos en globo son operados por {operator}.",
+    "rights": "© {year} MINARA SKY MOROCCO. Todos los derechos reservados."
+  },
+  "Experience": {
+    "perPerson": "por persona",
+    "priceOnRequest": "Precio a consultar",
+    "secondFlightUsually": "Segundo vuelo: normalmente {price} por persona",
+    "duration": "Unos {minutes} minutos de vuelo",
+    "includesTitle": "Qué incluye",
+    "scheduleTitle": "Horarios",
+    "pickup": "Recogida en el hotel: sobre las {time}",
+    "returnTime": "Regreso al hotel: sobre las {time}",
+    "scheduleNote": "Los horarios dependen de las condiciones meteorológicas y de la organización de la reserva.",
+    "bookCta": "Reservar esta experiencia por WhatsApp",
+    "whatsappMessage": "¡Hola! Me gustaría reservar: {experience}. ¿Podrían confirmarme la disponibilidad?",
+    "closingTitle": "¿Listo para reservar?",
+    "operatedBy": "Los vuelos en globo son operados por {operator}."
+  },
+  "Experiences": {
+    "title": "Nuestras experiencias",
+    "intro": "Desde el vuelo clásico hasta un globo privado, o simplemente un desayuno en la zona de despegue: elija lo que le convenga y reserve por WhatsApp.",
+    "metaDescription": "Experiencias en globo aerostático cerca de Marrakech. Compare las opciones y reserve por WhatsApp.",
+    "empty": "Las experiencias llegarán pronto."
+  },
+  "Faq": {
+    "title": "Preguntas frecuentes",
+    "intro": "Todo lo que puede querer saber antes de su vuelo. ¿No encuentra su respuesta? Escríbanos por WhatsApp.",
+    "metaDescription": "Respuestas sobre la reserva, la recogida, el pago, el clima y cómo es un vuelo en globo aerostático cerca de Marrakech.",
+    "empty": "Las preguntas y respuestas llegarán pronto.",
+    "stillTitle": "¿Tiene otra pregunta?",
+    "askCta": "Escríbanos por WhatsApp",
+    "askMessage": "¡Hola! Tengo una pregunta antes de reservar."
+  },
+  "Gallery": {
+    "title": "Galería",
+    "intro": "Globos aerostáticos sobre el campo alrededor de Marrakech.",
+    "metaDescription": "Fotos de vuelos en globo aerostático sobre el campo alrededor de Marrakech.",
+    "empty": "Las fotos llegarán pronto.",
+    "lightbox": "Visor de imágenes",
+    "close": "Cerrar imagen",
+    "previous": "Imagen anterior",
+    "next": "Imagen siguiente"
+  },
+  "Contact": {
+    "title": "Contacto y reservas",
+    "intro": "Reservar es sencillo: escríbanos por WhatsApp indicando la experiencia que le gusta y nos encargamos del resto.",
+    "metaDescription": "Contáctenos y reserve su experiencia en globo aerostático cerca de Marrakech por WhatsApp. Pago a la llegada, en efectivo o con tarjeta.",
+    "whatsappCta": "Reservar por WhatsApp",
+    "whatsappNote": "Las reservas para el mismo día pueden ser posibles, según la disponibilidad.",
+    "stepsTitle": "Cómo funciona la reserva",
+    "step1": "Elija su experiencia.",
+    "step2": "Contáctenos por WhatsApp.",
+    "step3": "Confirmamos la fecha, el número de pasajeros y la experiencia.",
+    "step4": "Le enviamos los detalles de la recogida y el punto de encuentro.",
+    "step5": "Un conductor le recoge.",
+    "step6": "Paga a su llegada.",
+    "paymentTitle": "Pago",
+    "paymentText": "Normalmente no se exige un depósito anticipado. Se paga a la llegada, en efectivo o con tarjeta.",
+    "cardFee": "El pago con tarjeta añade una comisión de {fee}. El pago en efectivo no tiene comisión.",
+    "pickupTitle": "Recogida en el hotel",
+    "pickupText": "En los vuelos en globo, la recogida en el hotel está incluida dentro de la zona habitual. Los hoteles más alejados pueden requerir un suplemento de transporte, comunicado de forma individual. Nuestro conductor espera unos 10 minutos después de la hora de recogida prevista.",
+    "launchTitle": "Zona de despegue",
+    "launchText": "Los vuelos despegan cerca de {place}, a unos 25 km de Marrakech.",
+    "mapLink": "Abrir la ubicación en Google Maps",
+    "groupsTitle": "Grupos y empresas",
+    "groupsText": "Pueden ofrecerse tarifas especiales para grandes grupos, empresas, agencias de viajes y eventos privados. Contáctenos para obtener un presupuesto personalizado.",
+    "groupsCta": "Pedir un presupuesto",
+    "groupsMessage": "¡Hola! Me gustaría un presupuesto para un grupo o evento privado."
+  },
+  "NotFound": {
+    "title": "Página no encontrada",
+    "text": "La página que busca no existe o se ha movido.",
+    "home": "Volver al inicio",
+    "experiences": "Ver nuestras experiencias"
+  },
+  "Error": {
+    "title": "Algo salió mal",
+    "text": "No pudimos cargar esta página. Inténtelo de nuevo en un momento.",
+    "retry": "Reintentar",
+    "home": "Volver al inicio"
+  }
+}

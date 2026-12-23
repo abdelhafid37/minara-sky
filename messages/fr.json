@@ -1,0 +1,132 @@
+{
+  "Home": {
+    "metaTitle": "Montgolfière Marrakech | MINARA SKY MOROCCO",
+    "metaDescription": "Réservez un vol en montgolfière près de Marrakech sur WhatsApp. Vues sur la campagne, petit-déjeuner marocain traditionnel et prise en charge à l'hôtel.",
+    "heroTitle": "Découvrez le Maroc vu d'en haut.",
+    "heroText": "Vivez la magie d'un vol en montgolfière au-dessus de Marrakech et profitez de vues inoubliables sur les montagnes de l'Atlas.",
+    "bookCta": "Réserver sur WhatsApp",
+    "seeExperiences": "Voir nos expériences",
+    "experiencesTitle": "Choisissez votre expérience",
+    "allExperiences": "Voir toutes les expériences",
+    "howTitle": "Comment ça marche",
+    "how1Title": "Choisissez et écrivez-nous",
+    "how1Text": "Choisissez une expérience et contactez-nous sur WhatsApp.",
+    "how2Title": "Nous confirmons tout",
+    "how2Text": "Nous confirmons la date, les passagers et les détails de prise en charge.",
+    "how3Title": "Retrouvez votre chauffeur",
+    "how3Text": "Un chauffeur vient vous chercher et vous payez à l'arrivée, en espèces ou par carte.",
+    "ctaTitle": "Prêt à découvrir le Maroc vu d'en haut ?",
+    "ctaText": "Écrivez-nous sur WhatsApp et nous confirmerons les disponibilités pour votre date.",
+    "galleryTitle": "Moments dans le ciel",
+    "galleryCta": "Voir toute la galerie",
+    "aboutTitle": "Qui opère les vols ?",
+    "aboutText": "MINARA SKY MOROCCO s'occupe de la vente et de la coordination des réservations. Les vols en montgolfière sont opérés par {operator}.",
+    "aboutCta": "En savoir plus sur nous",
+    "faqTitle": "Questions avant de voler",
+    "faqCta": "Voir toutes les questions"
+  },
+  "Nav": {
+    "experiences": "Expériences",
+    "gallery": "Galerie",
+    "about": "À propos",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "bookNow": "Réserver",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "menu": "Menu",
+    "mainNavigation": "Navigation principale",
+    "language": "Langue",
+    "skipToContent": "Aller au contenu"
+  },
+  "WhatsApp": {
+    "chat": "Discuter sur WhatsApp",
+    "defaultMessage": "Bonjour ! Je souhaite réserver une expérience en montgolfière à Marrakech."
+  },
+  "Footer": {
+    "tagline": "Découvrez le Maroc vu d'en haut.",
+    "explore": "Explorer",
+    "contact": "Contact",
+    "launch": "Zone de décollage : {place}",
+    "operatorNote": "MINARA SKY MOROCCO est une marque de vente et de réservation. Les vols en montgolfière sont opérés par {operator}.",
+    "rights": "© {year} MINARA SKY MOROCCO. Tous droits réservés."
+  },
+  "Experience": {
+    "perPerson": "par personne",
+    "priceOnRequest": "Prix sur demande",
+    "secondFlightUsually": "Second vol : généralement {price} par personne",
+    "duration": "Environ {minutes} minutes de vol",
+    "includesTitle": "Ce qui est inclus",
+    "scheduleTitle": "Horaires",
+    "pickup": "Prise en charge à l'hôtel : vers {time}",
+    "returnTime": "Retour à l'hôtel : vers {time}",
+    "scheduleNote": "Les horaires dépendent des conditions météo et des modalités de réservation.",
+    "bookCta": "Réserver cette expérience sur WhatsApp",
+    "whatsappMessage": "Bonjour ! Je souhaite réserver : {experience}. Pouvez-vous me confirmer les disponibilités ?",
+    "closingTitle": "Prêt à réserver ?",
+    "operatedBy": "Les vols en montgolfière sont opérés par {operator}."
+  },
+  "Experiences": {
+    "title": "Nos expériences",
+    "intro": "Du vol classique à la montgolfière privée, ou simplement un petit-déjeuner sur la zone de décollage : choisissez ce qui vous convient, puis réservez sur WhatsApp.",
+    "metaDescription": "Expériences en montgolfière près de Marrakech. Comparez les options et réservez sur WhatsApp.",
+    "empty": "Les expériences arrivent bientôt."
+  },
+  "Faq": {
+    "title": "Questions fréquentes",
+    "intro": "Tout ce que vous pouvez souhaiter savoir avant votre vol. Une question reste sans réponse ? Posez-la-nous sur WhatsApp.",
+    "metaDescription": "Réponses sur la réservation, la prise en charge, le paiement, la météo et le déroulement d'un vol en montgolfière près de Marrakech.",
+    "empty": "Les questions et réponses arrivent bientôt.",
+    "stillTitle": "Une autre question ?",
+    "askCta": "Écrivez-nous sur WhatsApp",
+    "askMessage": "Bonjour ! J'ai une question avant de réserver."
+  },
+  "Gallery": {
+    "title": "Galerie",
+    "intro": "Des montgolfières au-dessus de la campagne autour de Marrakech.",
+    "metaDescription": "Photos de vols en montgolfière au-dessus de la campagne autour de Marrakech.",
+    "empty": "Les photos arrivent bientôt.",
+    "lightbox": "Visionneuse d'images",
+    "close": "Fermer l'image",
+    "previous": "Image précédente",
+    "next": "Image suivante"
+  },
+  "Contact": {
+    "title": "Contact et réservation",
+    "intro": "Réserver est simple : écrivez-nous sur WhatsApp en nous indiquant l'expérience qui vous plaît, nous nous occupons du reste.",
+    "metaDescription": "Contactez-nous et réservez votre expérience en montgolfière près de Marrakech sur WhatsApp. Paiement à l'arrivée, en espèces ou par carte.",
+    "whatsappCta": "Réserver sur WhatsApp",
+    "whatsappNote": "Les réservations le jour même sont parfois possibles, selon les disponibilités.",
+    "stepsTitle": "Comment réserver",
+    "step1": "Choisissez votre expérience.",
+    "step2": "Contactez-nous sur WhatsApp.",
+    "step3": "Nous confirmons la date, le nombre de passagers et l'expérience.",
+    "step4": "Nous vous communiquons les détails de prise en charge et le point de rendez-vous.",
+    "step5": "Un chauffeur vient vous chercher.",
+    "step6": "Vous payez à l'arrivée.",
+    "paymentTitle": "Paiement",
+    "paymentText": "Aucun acompte n'est normalement demandé. Vous payez à l'arrivée, en espèces ou par carte.",
+    "cardFee": "Le paiement par carte ajoute des frais de {fee}. Le paiement en espèces est sans frais.",
+    "pickupTitle": "Prise en charge à l'hôtel",
+    "pickupText": "Pour les vols en montgolfière, la prise en charge à l'hôtel est incluse dans la zone habituelle. Les hôtels plus éloignés peuvent nécessiter des frais de transport supplémentaires, communiqués individuellement. Notre chauffeur attend environ 10 minutes après l'heure de prise en charge prévue.",
+    "launchTitle": "Zone de décollage",
+    "launchText": "Les vols décollent près de {place}, à environ 25 km de Marrakech.",
+    "mapLink": "Ouvrir l'emplacement dans Google Maps",
+    "groupsTitle": "Groupes et entreprises",
+    "groupsText": "Des tarifs spéciaux peuvent être proposés aux grands groupes, aux entreprises, aux agences de voyages et aux événements privés. Contactez-nous pour un devis personnalisé.",
+    "groupsCta": "Demander un devis",
+    "groupsMessage": "Bonjour ! Je souhaite un devis pour un groupe ou un événement privé."
+  },
+  "NotFound": {
+    "title": "Page introuvable",
+    "text": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "home": "Retour à l'accueil",
+    "experiences": "Voir nos expériences"
+  },
+  "Error": {
+    "title": "Une erreur est survenue",
+    "text": "Nous n'avons pas pu charger cette page. Veuillez réessayer dans un instant.",
+    "retry": "Réessayer",
+    "home": "Retour à l'accueil"
+  }
+}

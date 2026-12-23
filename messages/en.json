@@ -1,0 +1,132 @@
+{
+  "Home": {
+    "metaTitle": "Hot Air Balloon Marrakech | MINARA SKY MOROCCO",
+    "metaDescription": "Book a hot air balloon flight near Marrakech on WhatsApp. Countryside views, traditional Moroccan breakfast and hotel pickup.",
+    "heroTitle": "Discover Morocco From Above.",
+    "heroText": "Experience the magic of a hot air balloon flight over Marrakech and enjoy unforgettable views of the Atlas Mountains.",
+    "bookCta": "Book on WhatsApp",
+    "seeExperiences": "See our experiences",
+    "experiencesTitle": "Choose your experience",
+    "allExperiences": "See all experiences",
+    "howTitle": "How it works",
+    "how1Title": "Pick and message us",
+    "how1Text": "Choose an experience and contact us on WhatsApp.",
+    "how2Title": "We confirm everything",
+    "how2Text": "We confirm the date, the passengers and your pickup details.",
+    "how3Title": "Meet your driver",
+    "how3Text": "A driver collects you, and you pay on arrival, in cash or by card.",
+    "ctaTitle": "Ready to see Morocco from above?",
+    "ctaText": "Message us on WhatsApp and we'll confirm availability for your date.",
+    "galleryTitle": "Moments in the sky",
+    "galleryCta": "See the full gallery",
+    "aboutTitle": "Who operates the flights?",
+    "aboutText": "MINARA SKY MOROCCO handles sales and booking coordination. Balloon flights are operated by {operator}.",
+    "aboutCta": "More about us",
+    "faqTitle": "Questions before you fly",
+    "faqCta": "See all questions"
+  },
+  "Nav": {
+    "experiences": "Experiences",
+    "gallery": "Gallery",
+    "about": "About us",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "bookNow": "Book now",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menu": "Menu",
+    "mainNavigation": "Main navigation",
+    "language": "Language",
+    "skipToContent": "Skip to content"
+  },
+  "WhatsApp": {
+    "chat": "Chat on WhatsApp",
+    "defaultMessage": "Hello! I'd like to book a hot air balloon experience in Marrakech."
+  },
+  "Footer": {
+    "tagline": "Discover Morocco From Above.",
+    "explore": "Explore",
+    "contact": "Contact",
+    "launch": "Take-off area: {place}",
+    "operatorNote": "MINARA SKY MOROCCO is a booking and sales brand. Balloon flights are operated by {operator}.",
+    "rights": "© {year} MINARA SKY MOROCCO. All rights reserved."
+  },
+  "Experience": {
+    "perPerson": "per person",
+    "priceOnRequest": "Price on request",
+    "secondFlightUsually": "Second flight: usually {price} per person",
+    "duration": "About {minutes} minutes in the air",
+    "includesTitle": "What's included",
+    "scheduleTitle": "Schedule",
+    "pickup": "Hotel pickup: around {time}",
+    "returnTime": "Back at the hotel: around {time}",
+    "scheduleNote": "Schedules depend on weather conditions and booking arrangements.",
+    "bookCta": "Book this experience on WhatsApp",
+    "whatsappMessage": "Hello! I'd like to book: {experience}. Could you confirm availability?",
+    "closingTitle": "Ready to book?",
+    "operatedBy": "Balloon flights are operated by {operator}."
+  },
+  "Experiences": {
+    "title": "Our experiences",
+    "intro": "From the classic flight to a private balloon, or simply breakfast at the launch area: choose what suits you, then book on WhatsApp.",
+    "metaDescription": "Hot air balloon experiences near Marrakech. Compare the options and book on WhatsApp.",
+    "empty": "Experiences are coming soon."
+  },
+  "Faq": {
+    "title": "Frequently asked questions",
+    "intro": "Everything you may want to know before your flight. Can't find your answer? Ask us on WhatsApp.",
+    "metaDescription": "Answers about booking, pickup, payment, weather and what to expect on a hot air balloon flight near Marrakech.",
+    "empty": "Questions and answers are coming soon.",
+    "stillTitle": "Still have a question?",
+    "askCta": "Ask us on WhatsApp",
+    "askMessage": "Hello! I have a question before booking."
+  },
+  "Gallery": {
+    "title": "Gallery",
+    "intro": "Hot air balloons over the countryside around Marrakech.",
+    "metaDescription": "Photos of hot air balloon flights over the countryside around Marrakech.",
+    "empty": "Photos are coming soon.",
+    "lightbox": "Image viewer",
+    "close": "Close image",
+    "previous": "Previous image",
+    "next": "Next image"
+  },
+  "Contact": {
+    "title": "Contact and booking",
+    "intro": "Booking is simple: message us on WhatsApp with the experience you like, and we take care of the rest.",
+    "metaDescription": "Contact us and book your hot air balloon experience near Marrakech on WhatsApp. Payment on arrival, in cash or by card.",
+    "whatsappCta": "Book on WhatsApp",
+    "whatsappNote": "Same-day bookings may be possible, depending on availability.",
+    "stepsTitle": "How booking works",
+    "step1": "Choose your experience.",
+    "step2": "Contact us on WhatsApp.",
+    "step3": "We confirm the date, the number of passengers and the experience.",
+    "step4": "We share your pickup details and the meeting point.",
+    "step5": "A driver collects you.",
+    "step6": "You pay on arrival.",
+    "paymentTitle": "Payment",
+    "paymentText": "No advance deposit is normally required. You pay on arrival, in cash or by card.",
+    "cardFee": "Paying by card adds a fee of {fee}. Paying in cash has no fee.",
+    "pickupTitle": "Hotel pickup",
+    "pickupText": "For balloon flights, hotel pickup is included within the normal pickup area. Hotels farther away may require an additional transport fee, quoted individually. Our driver waits about 10 minutes after the scheduled pickup time.",
+    "launchTitle": "Take-off area",
+    "launchText": "Flights take off near {place}, about 25 km from Marrakech.",
+    "mapLink": "Open the location in Google Maps",
+    "groupsTitle": "Groups and companies",
+    "groupsText": "Special rates may be available for large groups, companies, travel agencies and private events. Contact us for a personalised quotation.",
+    "groupsCta": "Ask for a quotation",
+    "groupsMessage": "Hello! I'd like a quotation for a group or private event."
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for doesn't exist or has moved.",
+    "home": "Back to home",
+    "experiences": "See our experiences"
+  },
+  "Error": {
+    "title": "Something went wrong",
+    "text": "We couldn't load this page. Please try again in a moment.",
+    "retry": "Try again",
+    "home": "Back to home"
+  }
+}

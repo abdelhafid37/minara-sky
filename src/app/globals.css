@@ -1,1 +1,30 @@
 @import "tailwindcss";
+
+@theme {
+  --color-ink: #1e223d;
+  --color-paper: #f7f1e6;
+  --color-sand: #e6d5b7;
+  --color-accent: #f65220;
+}
+
+@theme inline {
+  --font-display: var(--font-cormorant-upright), serif;
+  --font-sans: var(--font-plus-jakarta-sans), system-ui, sans-serif;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-balance;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    @apply cursor-pointer;
+  }
+}
+
+@utility focus-ring {
+  @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent;
+}
